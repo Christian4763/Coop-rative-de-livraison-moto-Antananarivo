@@ -30,7 +30,7 @@
 | Partie | Progression (cases cochées / total) |
 |---|---|
 | 0. Préparation | 6 / 6 |
-| 1. Conception de la base | 0 / 8 |
+| 1. Conception de la base | 8 / 8 |
 | 2. Jeu de données de test | 0 / 6 |
 | 3. Saisie des tournées | 0 / 5 |
 | 4. Requêtes : bénéfices et rentabilité | 0 / 7 |
@@ -56,14 +56,14 @@
  
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Ensemble | Fait | À figer avant de se séparer |
-| [ ] | Modèle conceptuel de données (MCD) dessiné | Rajo | À faire | Relecture : Christian |
-| [ ] | Modèle logique de données (MLD) rédigé | Rajo | À faire | Relecture : Christian |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | Christian | À faire | |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | Christian | À faire | |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | Christian | À faire | |
-| [ ] | Table des pannes de moto (date de début, date de fin) | Rajo | À faire | |
-| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | Rajo | À faire | |
+| [X] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Ensemble | Fait | À figer avant de se séparer |
+| [X] | Modèle conceptuel de données (MCD) dessiné | Rajo | Fait | Relecture : Christian |
+| [X] | Modèle logique de données (MLD) rédigé | Rajo | Fait | Relecture : Christian |
+| [X] | Tables de référence : motos, livreurs, dépôts, zones de livraison | Christian | Fait | |
+| [X] | Distance en km définie par couple (dépôt de départ, zone de livraison) | Christian | Fait | |
+| [X] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | Christian | Fait | |
+| [X] | Table des pannes de moto (date de début, date de fin) | Rajo | Fait | |
+| [X] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | Rajo | Fait | |
  
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
  
