@@ -31,7 +31,7 @@
 |---|---|
 | 0. Préparation | 6 / 6 |
 | 1. Conception de la base | 8 / 8 |
-| 2. Jeu de données de test | 0 / 6 |
+| 2. Jeu de données de test | 5 / 6 |
 | 3. Saisie des tournées | 0 / 5 |
 | 4. Requêtes : bénéfices et rentabilité | 0 / 7 |
 | 5. Pannes et disponibilité | 0 / 5 |
@@ -71,11 +71,11 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
  
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Script `insert_data.sql` créé | Christian | À faire | Rajo ajoute ensuite sa section |
-| [ ] | Au moins 4 motos et 4 livreurs | Christian | À faire | |
-| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | Christian | À faire | |
-| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | Christian | À faire | |
-| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | Christian | À faire | |
+| [x] | Script `insert_data.sql` créé | Christian | Fait | Rajo ajoute ensuite sa section |
+| [x] | Au moins 4 motos et 4 livreurs | Christian | Fait | |
+| [x] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | Christian | Fait | |
+| [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | Christian | Fait | |
+| [x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | Christian | Fait | |
 | [ ] | Pannes insérées, dont une qui chevauche deux mois | Rajo | À faire | Inclure aussi les paramètres de salaire |
  
 ## 3. Saisie des tournées
